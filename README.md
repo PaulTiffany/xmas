@@ -14,6 +14,6 @@ A community Christmas music-video project, inspired by Ben Goertzel's five-stage
 - Public-domain reference: https://library.osu.edu/site/copyright/2018/12/21/public-domain-christmas-songs/
 
 ## Production
-Use ASTRA.md as the initialization request; ROADMAP.md is the accuracy contract; SUNO.json records the exact input and both take IDs; timing/beat-map.json and timing/word-map.json are provider analysis for selected B, not ground truth. Render the final video and retain source, alignment corrections, preview checks and reproducible build instructions. Publish a compact video (GitHub release asset if necessary, not a giant git blob) and link it here when available.
+Paste INIT.txt into Astra; ASTRA.md is the detailed production request and FORUM_POST.txt contains the complete ready-to-paste draft (including the original prompt); ROADMAP.md is the accuracy contract; SUNO.json records the exact input and both take IDs; timing/beat-map.json and timing/word-map.json are provider analysis for selected B, not ground truth. Render the final video and retain source, alignment corrections, preview checks and reproducible build instructions. Publish a compact video (GitHub release asset if necessary, not a giant git blob) and link it here when available.
 
 No paid external video generation, stems, or additional Suno downloads are authorized by this brief. 15 GB hard local footprint ceiling.
