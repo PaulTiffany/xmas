@@ -1,0 +1,3212 @@
+{
+  "audio_id": "9f78420c-487e-4625-b54e-9ead2b873415",
+  "status": "complete",
+  "words": [
+    {
+      "word": "On",
+      "start_s": 9.206,
+      "end_s": 9.366,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 9.481,
+      "end_s": 9.693,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " first",
+      "start_s": 9.693,
+      "end_s": 10.093,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " day",
+      "start_s": 10.113,
+      "end_s": 10.48,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " of",
+      "start_s": 10.489,
+      "end_s": 10.736,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Christmas",
+      "start_s": 10.78,
+      "end_s": 12.015,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nMy",
+      "start_s": 12.149,
+      "end_s": 12.469,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " true",
+      "start_s": 12.469,
+      "end_s": 12.788,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " love",
+      "start_s": 12.788,
+      "end_s": 13.136,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sent",
+      "start_s": 13.136,
+      "end_s": 13.418,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 13.418,
+      "end_s": 13.551,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " me",
+      "start_s": 13.551,
+      "end_s": 14.156,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nAn",
+      "start_s": 15.501,
+      "end_s": 15.661,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " O",
+      "start_s": 15.671,
+      "end_s": 15.778,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "me",
+      "start_s": 15.778,
+      "end_s": 16.05,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ga",
+      "start_s": 16.05,
+      "end_s": 16.401,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " in",
+      "start_s": 16.401,
+      "end_s": 16.573,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 16.581,
+      "end_s": 16.798,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " h",
+      "start_s": 16.798,
+      "end_s": 16.869,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ive",
+      "start_s": 16.869,
+      "end_s": 17.538,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\n\nWrap",
+      "start_s": 25.23,
+      "end_s": 25.55,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 25.58,
+      "end_s": 25.82,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " O",
+      "start_s": 25.848,
+      "end_s": 25.928,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "me",
+      "start_s": 26.028,
+      "end_s": 26.208,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ga",
+      "start_s": 26.208,
+      "end_s": 26.444,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " core",
+      "start_s": 26.444,
+      "end_s": 26.754,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " in",
+      "start_s": 26.754,
+      "end_s": 26.928,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hi",
+      "start_s": 26.964,
+      "end_s": 27.176,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ves",
+      "start_s": 27.176,
+      "end_s": 27.56,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ",\nLet",
+      "start_s": 29.319,
+      "end_s": 29.671,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " many",
+      "start_s": 29.671,
+      "end_s": 30.031,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ag",
+      "start_s": 30.133,
+      "end_s": 30.293,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ents",
+      "start_s": 30.354,
+      "end_s": 30.548,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " share",
+      "start_s": 30.548,
+      "end_s": 30.892,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " their",
+      "start_s": 30.892,
+      "end_s": 31.124,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " lives",
+      "start_s": 31.124,
+      "end_s": 31.554,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nOne",
+      "start_s": 33.152,
+      "end_s": 33.478,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " little",
+      "start_s": 33.727,
+      "end_s": 34.049,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " cell",
+      "start_s": 34.049,
+      "end_s": 34.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " can",
+      "start_s": 34.442,
+      "end_s": 34.666,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " learn",
+      "start_s": 34.666,
+      "end_s": 34.979,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 34.979,
+      "end_s": 35.059,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " part",
+      "start_s": 35.229,
+      "end_s": 35.549,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ";\nA",
+      "start_s": 37.024,
+      "end_s": 37.104,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " col",
+      "start_s": 37.192,
+      "end_s": 37.774,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ony",
+      "start_s": 37.783,
+      "end_s": 37.978,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " may",
+      "start_s": 37.978,
+      "end_s": 38.218,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " find",
+      "start_s": 38.218,
+      "end_s": 38.846,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " its",
+      "start_s": 38.935,
+      "end_s": 39.294,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " art",
+      "start_s": 39.353,
+      "end_s": 39.67,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nThen",
+      "start_s": 41.122,
+      "end_s": 41.442,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " I",
+      "start_s": 41.445,
+      "end_s": 41.525,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ter",
+      "start_s": 41.609,
+      "end_s": 41.835,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " turns",
+      "start_s": 41.835,
+      "end_s": 42.215,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 42.215,
+      "end_s": 42.357,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " w",
+      "start_s": 42.357,
+      "end_s": 42.411,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ren",
+      "start_s": 42.411,
+      "end_s": 42.483,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ch",
+      "start_s": 42.483,
+      "end_s": 42.632,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " within",
+      "start_s": 42.632,
+      "end_s": 43.112,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ",\nRewr",
+      "start_s": 43.299,
+      "end_s": 43.415,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ites",
+      "start_s": 43.415,
+      "end_s": 43.7,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 43.7,
+      "end_s": 43.898,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " way",
+      "start_s": 43.898,
+      "end_s": 44.189,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " its",
+      "start_s": 44.189,
+      "end_s": 44.388,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " work",
+      "start_s": 44.388,
+      "end_s": 44.723,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " begins",
+      "start_s": 44.723,
+      "end_s": 45.203,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nBen",
+      "start_s": 45.36,
+      "end_s": 45.593,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " puts",
+      "start_s": 45.593,
+      "end_s": 45.892,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " it",
+      "start_s": 45.892,
+      "end_s": 46.049,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 46.049,
+      "end_s": 46.312,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " work",
+      "start_s": 46.507,
+      "end_s": 46.827,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " today",
+      "start_s": 46.896,
+      "end_s": 47.296,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ":\nRe",
+      "start_s": 47.321,
+      "end_s": 47.468,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "se",
+      "start_s": 47.468,
+      "end_s": 47.595,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ar",
+      "start_s": 47.595,
+      "end_s": 47.688,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ch",
+      "start_s": 47.688,
+      "end_s": 47.817,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ing",
+      "start_s": 47.817,
+      "end_s": 48.101,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " how",
+      "start_s": 48.101,
+      "end_s": 48.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 48.431,
+      "end_s": 48.529,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " find",
+      "start_s": 48.529,
+      "end_s": 48.894,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 48.897,
+      "end_s": 49.021,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " way",
+      "start_s": 49.021,
+      "end_s": 49.261,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\n\nOn",
+      "start_s": 49.722,
+      "end_s": 49.882,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 49.905,
+      "end_s": 50.038,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " road",
+      "start_s": 50.038,
+      "end_s": 50.318,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 50.318,
+      "end_s": 50.478,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Christmas",
+      "start_s": 50.573,
+      "end_s": 51.293,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ",\nCount",
+      "start_s": 51.702,
+      "end_s": 51.994,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 51.994,
+      "end_s": 52.033,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " steps",
+      "start_s": 52.033,
+      "end_s": 52.407,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " with",
+      "start_s": 52.407,
+      "end_s": 52.628,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " me",
+      "start_s": 52.628,
+      "end_s": 52.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ":\nFive",
+      "start_s": 53.374,
+      "end_s": 53.694,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " golden",
+      "start_s": 53.748,
+      "end_s": 54.127,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " rings",
+      "start_s": 54.127,
+      "end_s": 54.527,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "!\nFive",
+      "start_s": 54.724,
+      "end_s": 55.044,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " steps",
+      "start_s": 55.074,
+      "end_s": 55.474,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", not",
+      "start_s": 55.615,
+      "end_s": 55.848,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " five",
+      "start_s": 55.848,
+      "end_s": 56.168,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " guarante",
+      "start_s": 56.382,
+      "end_s": 56.699,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "es",
+      "start_s": 56.699,
+      "end_s": 56.746,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nTwo",
+      "start_s": 56.746,
+      "end_s": 57.034,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": It",
+      "start_s": 57.872,
+      "end_s": 57.985,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "er",
+      "start_s": 57.985,
+      "end_s": 58.236,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " can",
+      "start_s": 58.236,
+      "end_s": 58.547,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " rev",
+      "start_s": 58.547,
+      "end_s": 58.695,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ise",
+      "start_s": 58.695,
+      "end_s": 59.09,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nOne",
+      "start_s": 59.318,
+      "end_s": 59.558,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": O",
+      "start_s": 59.602,
+      "end_s": 59.682,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "me",
+      "start_s": 59.71,
+      "end_s": 59.982,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ga",
+      "start_s": 59.982,
+      "end_s": 60.211,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " in",
+      "start_s": 60.356,
+      "end_s": 60.558,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 60.558,
+      "end_s": 60.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " h",
+      "start_s": 60.821,
+      "end_s": 60.897,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ive",
+      "start_s": 60.897,
+      "end_s": 61.137,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nRing",
+      "start_s": 61.399,
+      "end_s": 61.711,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 61.711,
+      "end_s": 61.844,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bells",
+      "start_s": 61.844,
+      "end_s": 62.244,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", let",
+      "start_s": 62.251,
+      "end_s": 62.574,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 62.587,
+      "end_s": 62.819,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " work",
+      "start_s": 62.819,
+      "end_s": 63.102,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " go",
+      "start_s": 63.102,
+      "end_s": 63.373,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " on",
+      "start_s": 63.396,
+      "end_s": 63.556,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ";\nWhat",
+      "start_s": 64.035,
+      "end_s": 64.252,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " we",
+      "start_s": 64.252,
+      "end_s": 64.493,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " build",
+      "start_s": 64.522,
+      "end_s": 64.794,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " is",
+      "start_s": 64.794,
+      "end_s": 65.003,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " not",
+      "start_s": 65.048,
+      "end_s": 65.288,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " yet",
+      "start_s": 65.526,
+      "end_s": 65.782,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " done",
+      "start_s": 65.95,
+      "end_s": 66.27,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\n\nNow",
+      "start_s": 81.524,
+      "end_s": 81.77,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " give",
+      "start_s": 81.948,
+      "end_s": 82.192,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " that",
+      "start_s": 82.192,
+      "end_s": 82.392,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " freedom",
+      "start_s": 82.392,
+      "end_s": 82.86,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " rules",
+      "start_s": 82.86,
+      "end_s": 83.26,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 83.27,
+      "end_s": 83.373,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " meet",
+      "start_s": 83.373,
+      "end_s": 83.661,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ";\nA",
+      "start_s": 83.661,
+      "end_s": 83.738,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " sand",
+      "start_s": 83.738,
+      "end_s": 84.093,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "box",
+      "start_s": 84.102,
+      "end_s": 84.375,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " for",
+      "start_s": 84.375,
+      "end_s": 84.63,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " each",
+      "start_s": 84.788,
+      "end_s": 84.951,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " new",
+      "start_s": 84.951,
+      "end_s": 85.323,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " repeat",
+      "start_s": 85.323,
+      "end_s": 85.78,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nGO",
+      "start_s": 85.78,
+      "end_s": 86.174,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "LEM",
+      "start_s": 86.174,
+      "end_s": 86.435,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " puts",
+      "start_s": 86.547,
+      "end_s": 86.853,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 86.853,
+      "end_s": 86.991,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " changes",
+      "start_s": 86.991,
+      "end_s": 87.504,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " through",
+      "start_s": 87.504,
+      "end_s": 87.946,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nTest",
+      "start_s": 87.946,
+      "end_s": 88.069,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "s",
+      "start_s": 88.069,
+      "end_s": 88.249,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " of",
+      "start_s": 88.249,
+      "end_s": 88.466,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " what",
+      "start_s": 88.466,
+      "end_s": 88.754,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " they",
+      "start_s": 88.754,
+      "end_s": 89.074,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ought",
+      "start_s": 89.129,
+      "end_s": 89.322,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 89.322,
+      "end_s": 89.53,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " do",
+      "start_s": 89.53,
+      "end_s": 89.696,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nLog",
+      "start_s": 90.113,
+      "end_s": 90.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 90.429,
+      "end_s": 90.548,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " change",
+      "start_s": 90.548,
+      "end_s": 90.954,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " and",
+      "start_s": 90.954,
+      "end_s": 91.135,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " check",
+      "start_s": 91.135,
+      "end_s": 91.43,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 91.43,
+      "end_s": 91.568,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " aim",
+      "start_s": 91.568,
+      "end_s": 91.808,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ";\nDon",
+      "start_s": 91.998,
+      "end_s": 92.026,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "'",
+      "start_s": 92.026,
+      "end_s": 92.093,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "t",
+      "start_s": 92.155,
+      "end_s": 92.156,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " let",
+      "start_s": 92.156,
+      "end_s": 92.406,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " impro",
+      "start_s": 92.406,
+      "end_s": 92.779,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "vement",
+      "start_s": 92.779,
+      "end_s": 93.13,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " change",
+      "start_s": 93.13,
+      "end_s": 93.481,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 93.481,
+      "end_s": 93.605,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " game",
+      "start_s": 93.605,
+      "end_s": 93.925,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nBefore",
+      "start_s": 94.117,
+      "end_s": 94.444,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 94.444,
+      "end_s": 94.624,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " change",
+      "start_s": 94.624,
+      "end_s": 95.009,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " can",
+      "start_s": 95.009,
+      "end_s": 95.219,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " go",
+      "start_s": 95.219,
+      "end_s": 95.453,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 95.533,
+      "end_s": 95.677,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " live",
+      "start_s": 95.677,
+      "end_s": 95.997,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ",\nTest",
+      "start_s": 96.04,
+      "end_s": 96.345,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " what",
+      "start_s": 96.345,
+      "end_s": 96.552,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 96.552,
+      "end_s": 96.731,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " change",
+      "start_s": 96.731,
+      "end_s": 97.04,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " will",
+      "start_s": 97.04,
+      "end_s": 97.287,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " take",
+      "start_s": 97.287,
+      "end_s": 97.607,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " and",
+      "start_s": 97.876,
+      "end_s": 98.116,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " give",
+      "start_s": 98.302,
+      "end_s": 98.622,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\n\nGoal",
+      "start_s": 98.84,
+      "end_s": 99.167,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "Chain",
+      "start_s": 99.167,
+      "end_s": 99.508,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "er",
+      "start_s": 99.508,
+      "end_s": 99.668,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", Met",
+      "start_s": 99.856,
+      "end_s": 100.096,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "aMo",
+      "start_s": 100.167,
+      "end_s": 100.467,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ",\nWhere",
+      "start_s": 100.467,
+      "end_s": 100.687,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " shall",
+      "start_s": 100.687,
+      "end_s": 101.077,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 101.077,
+      "end_s": 101.186,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " next",
+      "start_s": 101.186,
+      "end_s": 101.756,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " intention",
+      "start_s": 101.756,
+      "end_s": 102.408,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " go",
+      "start_s": 102.408,
+      "end_s": 102.582,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "?\nMedi",
+      "start_s": 102.899,
+      "end_s": 103.287,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "um",
+      "start_s": 103.287,
+      "end_s": 103.533,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "-term",
+      "start_s": 103.549,
+      "end_s": 103.869,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " memory",
+      "start_s": 103.915,
+      "end_s": 104.562,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ",\nIn",
+      "start_s": 104.632,
+      "end_s": 104.792,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 104.83,
+      "end_s": 105.043,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " At",
+      "start_s": 105.043,
+      "end_s": 105.114,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "om",
+      "start_s": 105.114,
+      "end_s": 105.268,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "space",
+      "start_s": 105.268,
+      "end_s": 105.663,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", a",
+      "start_s": 105.663,
+      "end_s": 105.788,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " history",
+      "start_s": 105.815,
+      "end_s": 106.387,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nPut",
+      "start_s": 107.045,
+      "end_s": 107.285,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " control",
+      "start_s": 107.428,
+      "end_s": 107.78,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " where",
+      "start_s": 107.78,
+      "end_s": 107.984,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " goals",
+      "start_s": 107.984,
+      "end_s": 108.34,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " res",
+      "start_s": 108.34,
+      "end_s": 108.466,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ide",
+      "start_s": 108.466,
+      "end_s": 108.741,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ";\nLet",
+      "start_s": 108.985,
+      "end_s": 109.225,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 109.227,
+      "end_s": 109.331,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " language",
+      "start_s": 109.331,
+      "end_s": 109.843,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " model",
+      "start_s": 109.843,
+      "end_s": 110.254,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ad",
+      "start_s": 110.26,
+      "end_s": 110.46,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 110.46,
+      "end_s": 110.569,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ise",
+      "start_s": 110.569,
+      "end_s": 110.809,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nA",
+      "start_s": 110.942,
+      "end_s": 111.022,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " v",
+      "start_s": 111.097,
+      "end_s": 111.293,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "alu",
+      "start_s": 111.311,
+      "end_s": 111.478,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ed",
+      "start_s": 111.478,
+      "end_s": 111.603,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " tool",
+      "start_s": 111.603,
+      "end_s": 111.923,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", not",
+      "start_s": 111.929,
+      "end_s": 112.152,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " on",
+      "start_s": 112.152,
+      "end_s": 112.334,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 112.344,
+      "end_s": 112.459,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " throne",
+      "start_s": 112.459,
+      "end_s": 112.87,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ";\nThe",
+      "start_s": 112.87,
+      "end_s": 113.019,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " words",
+      "start_s": 113.019,
+      "end_s": 113.419,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " it",
+      "start_s": 113.439,
+      "end_s": 113.612,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " wr",
+      "start_s": 113.612,
+      "end_s": 113.739,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ites",
+      "start_s": 113.739,
+      "end_s": 113.968,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " don",
+      "start_s": 113.968,
+      "end_s": 113.994,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "'",
+      "start_s": 113.994,
+      "end_s": 114.093,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "t",
+      "start_s": 114.14,
+      "end_s": 114.171,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " rule",
+      "start_s": 114.171,
+      "end_s": 114.482,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " alone",
+      "start_s": 114.482,
+      "end_s": 114.882,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\n\nOn",
+      "start_s": 115.263,
+      "end_s": 115.423,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 115.467,
+      "end_s": 115.563,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " road",
+      "start_s": 115.563,
+      "end_s": 115.861,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 115.861,
+      "end_s": 116.021,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Christmas",
+      "start_s": 116.087,
+      "end_s": 116.807,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ",\nCount",
+      "start_s": 117.235,
+      "end_s": 117.529,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 117.529,
+      "end_s": 117.58,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " steps",
+      "start_s": 117.58,
+      "end_s": 117.967,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " with",
+      "start_s": 117.967,
+      "end_s": 118.152,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " me",
+      "start_s": 118.152,
+      "end_s": 118.34,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ":\nFive",
+      "start_s": 118.796,
+      "end_s": 119.281,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " golden",
+      "start_s": 119.308,
+      "end_s": 119.671,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " rings",
+      "start_s": 119.671,
+      "end_s": 120.071,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "!\nFive",
+      "start_s": 120.251,
+      "end_s": 120.571,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " steps",
+      "start_s": 120.621,
+      "end_s": 121.021,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", not",
+      "start_s": 121.154,
+      "end_s": 121.394,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " five",
+      "start_s": 121.43,
+      "end_s": 121.75,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " guarante",
+      "start_s": 121.897,
+      "end_s": 122.272,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "es",
+      "start_s": 122.272,
+      "end_s": 122.564,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nFour",
+      "start_s": 122.876,
+      "end_s": 123.196,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": goals",
+      "start_s": 123.356,
+      "end_s": 123.689,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " and",
+      "start_s": 123.689,
+      "end_s": 123.824,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " memory",
+      "start_s": 123.824,
+      "end_s": 124.487,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nThree",
+      "start_s": 124.914,
+      "end_s": 125.314,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": te",
+      "start_s": 125.387,
+      "end_s": 125.484,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "s",
+      "start_s": 125.484,
+      "end_s": 125.77,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "t before",
+      "start_s": 125.77,
+      "end_s": 126.093,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " release",
+      "start_s": 126.093,
+      "end_s": 126.653,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nTwo",
+      "start_s": 126.975,
+      "end_s": 127.236,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": It",
+      "start_s": 127.536,
+      "end_s": 127.571,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "er",
+      "start_s": 127.571,
+      "end_s": 127.892,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " can",
+      "start_s": 127.892,
+      "end_s": 128.173,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " re",
+      "start_s": 128.202,
+      "end_s": 128.358,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 128.358,
+      "end_s": 128.494,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ise",
+      "start_s": 128.508,
+      "end_s": 128.999,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nAnd",
+      "start_s": 129.114,
+      "end_s": 129.259,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " O",
+      "start_s": 129.259,
+      "end_s": 129.455,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "me",
+      "start_s": 129.455,
+      "end_s": 129.963,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ga",
+      "start_s": 129.963,
+      "end_s": 130.325,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " in",
+      "start_s": 131.091,
+      "end_s": 131.208,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 131.208,
+      "end_s": 131.454,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " h",
+      "start_s": 131.48,
+      "end_s": 131.56,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ive",
+      "start_s": 131.623,
+      "end_s": 131.937,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\n\nLet",
+      "start_s": 139.493,
+      "end_s": 139.733,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 139.741,
+      "end_s": 139.781,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " top",
+      "start_s": 139.781,
+      "end_s": 139.986,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "m",
+      "start_s": 139.986,
+      "end_s": 140.054,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ost",
+      "start_s": 140.054,
+      "end_s": 140.334,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " lay",
+      "start_s": 140.338,
+      "end_s": 140.501,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ers",
+      "start_s": 140.501,
+      "end_s": 140.722,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " learn",
+      "start_s": 140.722,
+      "end_s": 141.122,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nAs",
+      "start_s": 141.455,
+      "end_s": 141.615,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 141.705,
+      "end_s": 141.714,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " st",
+      "start_s": 141.714,
+      "end_s": 141.787,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "or",
+      "start_s": 141.787,
+      "end_s": 141.927,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ed",
+      "start_s": 141.927,
+      "end_s": 142.089,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " rel",
+      "start_s": 142.089,
+      "end_s": 142.427,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ations",
+      "start_s": 142.427,
+      "end_s": 142.749,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " turn",
+      "start_s": 142.749,
+      "end_s": 143.069,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nFrom",
+      "start_s": 143.585,
+      "end_s": 143.809,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 143.809,
+      "end_s": 144,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " At",
+      "start_s": 144,
+      "end_s": 144.065,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "om",
+      "start_s": 144.065,
+      "end_s": 144.205,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "space",
+      "start_s": 144.205,
+      "end_s": 144.588,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 144.588,
+      "end_s": 144.776,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " weight",
+      "start_s": 144.776,
+      "end_s": 144.864,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "s",
+      "start_s": 144.864,
+      "end_s": 145.047,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ",\nContin",
+      "start_s": 145.305,
+      "end_s": 145.567,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "u",
+      "start_s": 145.567,
+      "end_s": 145.669,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "al",
+      "start_s": 145.669,
+      "end_s": 145.932,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " tun",
+      "start_s": 145.932,
+      "end_s": 146.089,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ing",
+      "start_s": 146.089,
+      "end_s": 146.306,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", up",
+      "start_s": 146.306,
+      "end_s": 146.388,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "date",
+      "start_s": 146.388,
+      "end_s": 146.708,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " by",
+      "start_s": 146.744,
+      "end_s": 146.904,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " up",
+      "start_s": 147.04,
+      "end_s": 147.177,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "d",
+      "start_s": 147.177,
+      "end_s": 147.294,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ate",
+      "start_s": 147.296,
+      "end_s": 147.536,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nAt",
+      "start_s": 147.69,
+      "end_s": 147.836,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " G",
+      "start_s": 147.836,
+      "end_s": 147.934,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " P ",
+      "start_s": 148.095,
+      "end_s": 148.175,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "T",
+      "start_s": 148.336,
+      "end_s": 148.495,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " three",
+      "start_s": 148.61,
+      "end_s": 148.724,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " scale",
+      "start_s": 148.724,
+      "end_s": 149.124,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", it",
+      "start_s": 149.153,
+      "end_s": 149.19,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " works",
+      "start_s": 149.19,
+      "end_s": 149.464,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ok",
+      "start_s": 149.464,
+      "end_s": 149.521,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ay",
+      "start_s": 149.521,
+      "end_s": 149.691,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ";\nAt",
+      "start_s": 149.852,
+      "end_s": 149.893,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " front",
+      "start_s": 149.893,
+      "end_s": 150.222,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ier",
+      "start_s": 150.222,
+      "end_s": 150.318,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " scale",
+      "start_s": 150.318,
+      "end_s": 150.718,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", not",
+      "start_s": 150.84,
+      "end_s": 151.047,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " yet",
+      "start_s": 151.047,
+      "end_s": 151.287,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " today",
+      "start_s": 151.383,
+      "end_s": 151.783,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nMore",
+      "start_s": 152.017,
+      "end_s": 152.337,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " comp",
+      "start_s": 152.371,
+      "end_s": 152.537,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ute",
+      "start_s": 152.537,
+      "end_s": 152.893,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 152.918,
+      "end_s": 153.076,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " test",
+      "start_s": 153.076,
+      "end_s": 153.396,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 153.398,
+      "end_s": 153.52,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " climb",
+      "start_s": 153.52,
+      "end_s": 153.92,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ";\nThree",
+      "start_s": 154.098,
+      "end_s": 154.333,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " through",
+      "start_s": 154.333,
+      "end_s": 154.542,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " five",
+      "start_s": 154.542,
+      "end_s": 154.862,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " take",
+      "start_s": 154.931,
+      "end_s": 155.147,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " re",
+      "start_s": 155.147,
+      "end_s": 155.218,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "se",
+      "start_s": 155.218,
+      "end_s": 155.364,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ar",
+      "start_s": 155.364,
+      "end_s": 155.446,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ch",
+      "start_s": 155.446,
+      "end_s": 155.64,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " time",
+      "start_s": 155.662,
+      "end_s": 155.982,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\n\nOn",
+      "start_s": 174.631,
+      "end_s": 174.791,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 174.843,
+      "end_s": 174.939,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " road",
+      "start_s": 174.939,
+      "end_s": 175.26,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " to",
+      "start_s": 175.26,
+      "end_s": 175.42,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Christmas",
+      "start_s": 175.506,
+      "end_s": 176.226,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ",\nCount",
+      "start_s": 176.647,
+      "end_s": 176.948,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 176.948,
+      "end_s": 176.996,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " steps",
+      "start_s": 176.996,
+      "end_s": 177.349,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " with",
+      "start_s": 177.349,
+      "end_s": 177.596,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " me",
+      "start_s": 177.596,
+      "end_s": 177.816,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ":\nFive",
+      "start_s": 178.15,
+      "end_s": 178.47,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " golden",
+      "start_s": 178.65,
+      "end_s": 179.096,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " rings",
+      "start_s": 179.096,
+      "end_s": 179.496,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "!\nFive",
+      "start_s": 179.705,
+      "end_s": 180.025,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": top",
+      "start_s": 180.318,
+      "end_s": 180.558,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " lay",
+      "start_s": 180.658,
+      "end_s": 180.898,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ers",
+      "start_s": 180.898,
+      "end_s": 181.243,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " learning",
+      "start_s": 181.26,
+      "end_s": 181.933,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nFour",
+      "start_s": 182.246,
+      "end_s": 182.691,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": goals",
+      "start_s": 182.726,
+      "end_s": 183.069,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " and",
+      "start_s": 183.069,
+      "end_s": 183.234,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " memory",
+      "start_s": 183.234,
+      "end_s": 183.714,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nThree",
+      "start_s": 184.329,
+      "end_s": 184.729,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": te",
+      "start_s": 184.807,
+      "end_s": 184.974,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "s",
+      "start_s": 184.974,
+      "end_s": 185.08,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "t before",
+      "start_s": 185.203,
+      "end_s": 185.488,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " release",
+      "start_s": 185.488,
+      "end_s": 186.048,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nTwo",
+      "start_s": 186.329,
+      "end_s": 186.609,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ": It",
+      "start_s": 186.906,
+      "end_s": 187.016,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "er",
+      "start_s": 187.016,
+      "end_s": 187.279,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " can",
+      "start_s": 187.279,
+      "end_s": 187.534,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " re",
+      "start_s": 187.561,
+      "end_s": 187.711,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "v",
+      "start_s": 187.711,
+      "end_s": 187.854,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ise",
+      "start_s": 187.863,
+      "end_s": 188.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nAnd",
+      "start_s": 188.469,
+      "end_s": 188.669,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " O",
+      "start_s": 188.669,
+      "end_s": 188.819,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "me",
+      "start_s": 188.819,
+      "end_s": 189.331,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ga",
+      "start_s": 189.331,
+      "end_s": 189.761,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " in",
+      "start_s": 190.452,
+      "end_s": 190.628,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 190.628,
+      "end_s": 190.814,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " h",
+      "start_s": 190.828,
+      "end_s": 190.973,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ive",
+      "start_s": 190.973,
+      "end_s": 191.311,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "!\n\nTeach",
+      "start_s": 194.478,
+      "end_s": 194.741,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " one",
+      "start_s": 194.741,
+      "end_s": 195.003,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " cell",
+      "start_s": 195.003,
+      "end_s": 195.374,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", then",
+      "start_s": 195.376,
+      "end_s": 195.649,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " teach",
+      "start_s": 195.649,
+      "end_s": 195.969,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " another",
+      "start_s": 195.969,
+      "end_s": 196.501,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ";\nWhy",
+      "start_s": 196.501,
+      "end_s": 196.741,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " one",
+      "start_s": 196.758,
+      "end_s": 197.009,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " th",
+      "start_s": 197.009,
+      "end_s": 197.103,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ri",
+      "start_s": 197.103,
+      "end_s": 197.179,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ves",
+      "start_s": 197.179,
+      "end_s": 197.419,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " more",
+      "start_s": 197.467,
+      "end_s": 197.702,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " than",
+      "start_s": 197.702,
+      "end_s": 197.951,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 197.951,
+      "end_s": 198.077,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " other",
+      "start_s": 198.077,
+      "end_s": 198.477,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "\nIs",
+      "start_s": 198.802,
+      "end_s": 198.974,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 198.975,
+      "end_s": 199.081,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " question",
+      "start_s": 199.081,
+      "end_s": 199.711,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", not",
+      "start_s": 199.711,
+      "end_s": 199.887,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " a",
+      "start_s": 199.887,
+      "end_s": 200.075,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " claim",
+      "start_s": 200.075,
+      "end_s": 200.494,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nNo",
+      "start_s": 200.695,
+      "end_s": 200.874,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " two",
+      "start_s": 200.874,
+      "end_s": 201.083,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " hi",
+      "start_s": 201.083,
+      "end_s": 201.251,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ves",
+      "start_s": 201.251,
+      "end_s": 201.491,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " need",
+      "start_s": 201.498,
+      "end_s": 201.734,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " grow",
+      "start_s": 201.734,
+      "end_s": 202.011,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 202.011,
+      "end_s": 202.088,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " same",
+      "start_s": 202.088,
+      "end_s": 202.475,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nFrom",
+      "start_s": 202.743,
+      "end_s": 203.01,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 203.01,
+      "end_s": 203.233,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " ag",
+      "start_s": 203.233,
+      "end_s": 203.428,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ents",
+      "start_s": 203.428,
+      "end_s": 203.75,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", hi",
+      "start_s": 203.75,
+      "end_s": 203.904,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ves",
+      "start_s": 203.904,
+      "end_s": 204.055,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " may",
+      "start_s": 204.055,
+      "end_s": 204.289,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " rise",
+      "start_s": 204.289,
+      "end_s": 204.609,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ";\nSuper",
+      "start_s": 204.719,
+      "end_s": 205.023,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "col",
+      "start_s": 205.023,
+      "end_s": 205.175,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "on",
+      "start_s": 205.175,
+      "end_s": 205.347,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": "ies",
+      "start_s": 205.347,
+      "end_s": 205.614,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", a",
+      "start_s": 205.641,
+      "end_s": 205.725,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " new",
+      "start_s": 205.725,
+      "end_s": 205.953,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " surprise",
+      "start_s": 205.953,
+      "end_s": 206.593,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nRing",
+      "start_s": 206.799,
+      "end_s": 207.071,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 207.071,
+      "end_s": 207.222,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " bells",
+      "start_s": 207.222,
+      "end_s": 207.622,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", let",
+      "start_s": 207.668,
+      "end_s": 208.012,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " the",
+      "start_s": 208.012,
+      "end_s": 208.232,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " work",
+      "start_s": 208.232,
+      "end_s": 208.521,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " go",
+      "start_s": 208.521,
+      "end_s": 208.773,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " on",
+      "start_s": 208.828,
+      "end_s": 208.988,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ";\nWhat",
+      "start_s": 209.438,
+      "end_s": 209.63,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " we",
+      "start_s": 209.63,
+      "end_s": 209.853,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " build",
+      "start_s": 209.895,
+      "end_s": 210.212,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " is",
+      "start_s": 210.212,
+      "end_s": 210.413,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " not",
+      "start_s": 210.418,
+      "end_s": 210.72,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " yet",
+      "start_s": 210.9,
+      "end_s": 211.289,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " done",
+      "start_s": 211.4,
+      "end_s": 211.72,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ".\nMerry",
+      "start_s": 216.038,
+      "end_s": 216.438,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": " Christmas",
+      "start_s": 216.494,
+      "end_s": 217.138,
+      "success": true,
+      "p_align": 1
+    },
+    {
+      "word": ", everyone.\n\n",
+      "start_s": 217.138,
+      "end_s": 217.857,
+      "success": true,
+      "p_align": 1
+    }
+  ]
+}
