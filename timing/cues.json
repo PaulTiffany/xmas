@@ -1,0 +1,2395 @@
+{
+  "take": "9f78420c-487e-4625-b54e-9ead2b873415",
+  "offset": 0,
+  "unit": "seconds from decoded PCM start",
+  "cues": [
+    {
+      "text": "On the first day of Christmas",
+      "show": 9.085,
+      "release": 12.03,
+      "words": [
+        {
+          "text": "On",
+          "start": 9.2,
+          "end": 9.45
+        },
+        {
+          "text": "the",
+          "start": 9.45,
+          "end": 9.69
+        },
+        {
+          "text": "first",
+          "start": 9.69,
+          "end": 10.1
+        },
+        {
+          "text": "day",
+          "start": 10.1,
+          "end": 10.48
+        },
+        {
+          "text": "of",
+          "start": 10.48,
+          "end": 10.75
+        },
+        {
+          "text": "Christmas",
+          "start": 10.75,
+          "end": 12.03
+        }
+      ],
+      "hide": 12.03
+    },
+    {
+      "text": "My true love sent to me",
+      "show": 12.03,
+      "release": 14.02,
+      "words": [
+        {
+          "text": "My",
+          "start": 12.14,
+          "end": 12.45
+        },
+        {
+          "text": "true",
+          "start": 12.45,
+          "end": 12.8
+        },
+        {
+          "text": "love",
+          "start": 12.8,
+          "end": 13.12
+        },
+        {
+          "text": "sent",
+          "start": 13.12,
+          "end": 13.4
+        },
+        {
+          "text": "to",
+          "start": 13.4,
+          "end": 13.55
+        },
+        {
+          "text": "me",
+          "start": 13.55,
+          "end": 14.02
+        }
+      ],
+      "hide": 14.3
+    },
+    {
+      "text": "An Omega in a hive.",
+      "show": 15.375,
+      "release": 18.28,
+      "words": [
+        {
+          "text": "An",
+          "start": 15.49,
+          "end": 15.67
+        },
+        {
+          "text": "Omega",
+          "start": 15.67,
+          "end": 16.37
+        },
+        {
+          "text": "in",
+          "start": 16.37,
+          "end": 16.56
+        },
+        {
+          "text": "a",
+          "start": 16.56,
+          "end": 16.78
+        },
+        {
+          "text": "hive.",
+          "start": 16.78,
+          "end": 18.28
+        }
+      ],
+      "hide": 18.56
+    },
+    {
+      "text": "Wrap the Omega core in hives,",
+      "show": 25.145,
+      "release": 27.72,
+      "words": [
+        {
+          "text": "Wrap",
+          "start": 25.26,
+          "end": 25.56
+        },
+        {
+          "text": "the",
+          "start": 25.56,
+          "end": 25.82
+        },
+        {
+          "text": "Omega",
+          "start": 25.82,
+          "end": 26.43
+        },
+        {
+          "text": "core",
+          "start": 26.43,
+          "end": 26.73
+        },
+        {
+          "text": "in",
+          "start": 26.73,
+          "end": 26.97
+        },
+        {
+          "text": "hives,",
+          "start": 26.97,
+          "end": 27.72
+        }
+      ],
+      "hide": 28.0
+    },
+    {
+      "text": "Let many agents share their lives.",
+      "show": 29.205,
+      "release": 31.84,
+      "words": [
+        {
+          "text": "Let",
+          "start": 29.32,
+          "end": 29.65
+        },
+        {
+          "text": "many",
+          "start": 29.65,
+          "end": 30.09
+        },
+        {
+          "text": "agents",
+          "start": 30.09,
+          "end": 30.55
+        },
+        {
+          "text": "share",
+          "start": 30.55,
+          "end": 30.89
+        },
+        {
+          "text": "their",
+          "start": 30.89,
+          "end": 31.11
+        },
+        {
+          "text": "lives.",
+          "start": 31.11,
+          "end": 31.84
+        }
+      ],
+      "hide": 32.12
+    },
+    {
+      "text": "One little cell can learn a part,",
+      "show": 33.125,
+      "release": 35.62,
+      "words": [
+        {
+          "text": "One",
+          "start": 33.24,
+          "end": 33.73
+        },
+        {
+          "text": "little",
+          "start": 33.73,
+          "end": 34.05
+        },
+        {
+          "text": "cell",
+          "start": 34.05,
+          "end": 34.42
+        },
+        {
+          "text": "can",
+          "start": 34.42,
+          "end": 34.66
+        },
+        {
+          "text": "learn",
+          "start": 34.66,
+          "end": 34.99
+        },
+        {
+          "text": "a",
+          "start": 34.99,
+          "end": 35.2
+        },
+        {
+          "text": "part,",
+          "start": 35.2,
+          "end": 35.62
+        }
+      ],
+      "hide": 35.9
+    },
+    {
+      "text": "A colony may find its art.",
+      "show": 36.935,
+      "release": 39.79,
+      "words": [
+        {
+          "text": "A",
+          "start": 37.05,
+          "end": 37.22
+        },
+        {
+          "text": "colony",
+          "start": 37.22,
+          "end": 37.99
+        },
+        {
+          "text": "may",
+          "start": 37.99,
+          "end": 38.23
+        },
+        {
+          "text": "find",
+          "start": 38.23,
+          "end": 38.94
+        },
+        {
+          "text": "its",
+          "start": 38.94,
+          "end": 39.34
+        },
+        {
+          "text": "art.",
+          "start": 39.34,
+          "end": 39.79
+        }
+      ],
+      "hide": 40.07
+    },
+    {
+      "text": "Then Iter turns the wrench within,",
+      "show": 41.035,
+      "release": 43.18,
+      "words": [
+        {
+          "text": "Then",
+          "start": 41.15,
+          "end": 41.46
+        },
+        {
+          "text": "Iter",
+          "start": 41.46,
+          "end": 41.84
+        },
+        {
+          "text": "turns",
+          "start": 41.84,
+          "end": 42.17
+        },
+        {
+          "text": "the",
+          "start": 42.17,
+          "end": 42.34
+        },
+        {
+          "text": "wrench",
+          "start": 42.34,
+          "end": 42.65
+        },
+        {
+          "text": "within,",
+          "start": 42.65,
+          "end": 43.18
+        }
+      ],
+      "hide": 43.18
+    },
+    {
+      "text": "Rewrites the way its work begins.",
+      "show": 43.18,
+      "release": 45.28,
+      "words": [
+        {
+          "text": "Rewrites",
+          "start": 43.28,
+          "end": 43.68
+        },
+        {
+          "text": "the",
+          "start": 43.68,
+          "end": 43.9
+        },
+        {
+          "text": "way",
+          "start": 43.9,
+          "end": 44.18
+        },
+        {
+          "text": "its",
+          "start": 44.18,
+          "end": 44.39
+        },
+        {
+          "text": "work",
+          "start": 44.39,
+          "end": 44.72
+        },
+        {
+          "text": "begins.",
+          "start": 44.72,
+          "end": 45.28
+        }
+      ],
+      "hide": 45.28
+    },
+    {
+      "text": "Ben puts it to work today",
+      "show": 45.28,
+      "release": 47.25,
+      "words": [
+        {
+          "text": "Ben",
+          "start": 45.34,
+          "end": 45.6
+        },
+        {
+          "text": "puts",
+          "start": 45.6,
+          "end": 45.87
+        },
+        {
+          "text": "it",
+          "start": 45.87,
+          "end": 46.05
+        },
+        {
+          "text": "to",
+          "start": 46.05,
+          "end": 46.44
+        },
+        {
+          "text": "work",
+          "start": 46.44,
+          "end": 46.85
+        },
+        {
+          "text": "today",
+          "start": 46.85,
+          "end": 47.25
+        }
+      ],
+      "hide": 47.25
+    },
+    {
+      "text": "Researching how to find a way.",
+      "show": 47.25,
+      "release": 49.6,
+      "words": [
+        {
+          "text": "Researching",
+          "start": 47.32,
+          "end": 48.1
+        },
+        {
+          "text": "how",
+          "start": 48.1,
+          "end": 48.4
+        },
+        {
+          "text": "to",
+          "start": 48.4,
+          "end": 48.53
+        },
+        {
+          "text": "find",
+          "start": 48.53,
+          "end": 48.88
+        },
+        {
+          "text": "a",
+          "start": 48.88,
+          "end": 49.02
+        },
+        {
+          "text": "way.",
+          "start": 49.02,
+          "end": 49.6
+        }
+      ],
+      "hide": 49.6
+    },
+    {
+      "text": "On the road to Christmas,",
+      "show": 49.6,
+      "release": 51.37,
+      "words": [
+        {
+          "text": "On",
+          "start": 49.69,
+          "end": 49.88
+        },
+        {
+          "text": "the",
+          "start": 49.88,
+          "end": 50.02
+        },
+        {
+          "text": "road",
+          "start": 50.02,
+          "end": 50.31
+        },
+        {
+          "text": "to",
+          "start": 50.31,
+          "end": 50.55
+        },
+        {
+          "text": "Christmas,",
+          "start": 50.55,
+          "end": 51.37
+        }
+      ],
+      "hide": 51.565
+    },
+    {
+      "text": "Count the steps with me",
+      "show": 51.565,
+      "release": 52.92,
+      "words": [
+        {
+          "text": "Count",
+          "start": 51.68,
+          "end": 51.93
+        },
+        {
+          "text": "the",
+          "start": 51.93,
+          "end": 52.06
+        },
+        {
+          "text": "steps",
+          "start": 52.06,
+          "end": 52.4
+        },
+        {
+          "text": "with",
+          "start": 52.4,
+          "end": 52.6
+        },
+        {
+          "text": "me",
+          "start": 52.6,
+          "end": 52.92
+        }
+      ],
+      "hide": 53.2
+    },
+    {
+      "text": "Five golden rings!",
+      "show": 53.215,
+      "release": 54.47,
+      "words": [
+        {
+          "text": "Five",
+          "start": 53.33,
+          "end": 53.72
+        },
+        {
+          "text": "golden",
+          "start": 53.72,
+          "end": 54.1
+        },
+        {
+          "text": "rings!",
+          "start": 54.1,
+          "end": 54.47
+        }
+      ],
+      "hide": 54.605
+    },
+    {
+      "text": "Five steps, not five guarantees.",
+      "show": 54.605,
+      "release": 57.26,
+      "words": [
+        {
+          "text": "Five",
+          "start": 54.72,
+          "end": 55.04
+        },
+        {
+          "text": "steps,",
+          "start": 55.04,
+          "end": 55.55
+        },
+        {
+          "text": "not",
+          "start": 55.55,
+          "end": 55.86
+        },
+        {
+          "text": "five",
+          "start": 55.86,
+          "end": 56.28
+        },
+        {
+          "text": "guarantees.",
+          "start": 56.28,
+          "end": 57.26
+        }
+      ],
+      "hide": 57.54
+    },
+    {
+      "text": "Iter can revise.",
+      "show": 57.715,
+      "release": 59.21,
+      "words": [
+        {
+          "text": "Iter",
+          "start": 57.83,
+          "end": 58.22
+        },
+        {
+          "text": "can",
+          "start": 58.22,
+          "end": 58.53
+        },
+        {
+          "text": "revise.",
+          "start": 58.53,
+          "end": 59.21
+        }
+      ],
+      "hide": 59.21
+    },
+    {
+      "text": "One \u2014 Omega in a hive.",
+      "show": 59.21,
+      "release": 61.28,
+      "words": [
+        {
+          "text": "One",
+          "start": 59.31,
+          "end": 59.61
+        },
+        {
+          "text": "Omega",
+          "start": 59.61,
+          "end": 60.32
+        },
+        {
+          "text": "in",
+          "start": 60.32,
+          "end": 60.55
+        },
+        {
+          "text": "a",
+          "start": 60.55,
+          "end": 60.81
+        },
+        {
+          "text": "hive.",
+          "start": 60.81,
+          "end": 61.28
+        }
+      ],
+      "separator": "\u2014",
+      "hide": 61.28
+    },
+    {
+      "text": "Ring the bells, let the work go on,",
+      "show": 61.28,
+      "release": 63.89,
+      "words": [
+        {
+          "text": "Ring",
+          "start": 61.36,
+          "end": 61.68
+        },
+        {
+          "text": "the",
+          "start": 61.68,
+          "end": 61.83
+        },
+        {
+          "text": "bells,",
+          "start": 61.83,
+          "end": 62.25
+        },
+        {
+          "text": "let",
+          "start": 62.25,
+          "end": 62.55
+        },
+        {
+          "text": "the",
+          "start": 62.55,
+          "end": 62.81
+        },
+        {
+          "text": "work",
+          "start": 62.81,
+          "end": 63.1
+        },
+        {
+          "text": "go",
+          "start": 63.1,
+          "end": 63.35
+        },
+        {
+          "text": "on,",
+          "start": 63.35,
+          "end": 63.89
+        }
+      ],
+      "hide": 63.89
+    },
+    {
+      "text": "What we build is not yet done.",
+      "show": 63.89,
+      "release": 66.36,
+      "words": [
+        {
+          "text": "What",
+          "start": 64.0,
+          "end": 64.25
+        },
+        {
+          "text": "we",
+          "start": 64.25,
+          "end": 64.51
+        },
+        {
+          "text": "build",
+          "start": 64.51,
+          "end": 64.79
+        },
+        {
+          "text": "is",
+          "start": 64.79,
+          "end": 65.0
+        },
+        {
+          "text": "not",
+          "start": 65.0,
+          "end": 65.48
+        },
+        {
+          "text": "yet",
+          "start": 65.48,
+          "end": 65.99
+        },
+        {
+          "text": "done.",
+          "start": 65.99,
+          "end": 66.36
+        }
+      ],
+      "hide": 66.64
+    },
+    {
+      "text": "Now give that freedom rules to meet,",
+      "show": 81.435,
+      "release": 83.61,
+      "words": [
+        {
+          "text": "Now",
+          "start": 81.55,
+          "end": 81.94
+        },
+        {
+          "text": "give",
+          "start": 81.94,
+          "end": 82.18
+        },
+        {
+          "text": "that",
+          "start": 82.18,
+          "end": 82.38
+        },
+        {
+          "text": "freedom",
+          "start": 82.38,
+          "end": 82.85
+        },
+        {
+          "text": "rules",
+          "start": 82.85,
+          "end": 83.23
+        },
+        {
+          "text": "to",
+          "start": 83.23,
+          "end": 83.36
+        },
+        {
+          "text": "meet,",
+          "start": 83.36,
+          "end": 83.61
+        }
+      ],
+      "hide": 83.61
+    },
+    {
+      "text": "A sandbox for each new repeat.",
+      "show": 83.61,
+      "release": 85.7,
+      "words": [
+        {
+          "text": "A",
+          "start": 83.65,
+          "end": 83.76
+        },
+        {
+          "text": "sandbox",
+          "start": 83.76,
+          "end": 84.37
+        },
+        {
+          "text": "for",
+          "start": 84.37,
+          "end": 84.73
+        },
+        {
+          "text": "each",
+          "start": 84.73,
+          "end": 84.97
+        },
+        {
+          "text": "new",
+          "start": 84.97,
+          "end": 85.3
+        },
+        {
+          "text": "repeat.",
+          "start": 85.3,
+          "end": 85.7
+        }
+      ],
+      "hide": 85.7
+    },
+    {
+      "text": "GOLEM puts the changes through",
+      "show": 85.7,
+      "release": 87.88,
+      "words": [
+        {
+          "text": "GOLEM",
+          "start": 85.78,
+          "end": 86.51
+        },
+        {
+          "text": "puts",
+          "start": 86.51,
+          "end": 86.84
+        },
+        {
+          "text": "the",
+          "start": 86.84,
+          "end": 86.99
+        },
+        {
+          "text": "changes",
+          "start": 86.99,
+          "end": 87.48
+        },
+        {
+          "text": "through",
+          "start": 87.48,
+          "end": 87.88
+        }
+      ],
+      "hide": 87.88
+    },
+    {
+      "text": "Tests of what they ought to do.",
+      "show": 87.88,
+      "release": 89.83,
+      "words": [
+        {
+          "text": "Tests",
+          "start": 87.93,
+          "end": 88.26
+        },
+        {
+          "text": "of",
+          "start": 88.26,
+          "end": 88.45
+        },
+        {
+          "text": "what",
+          "start": 88.45,
+          "end": 88.76
+        },
+        {
+          "text": "they",
+          "start": 88.76,
+          "end": 89.09
+        },
+        {
+          "text": "ought",
+          "start": 89.09,
+          "end": 89.34
+        },
+        {
+          "text": "to",
+          "start": 89.34,
+          "end": 89.52
+        },
+        {
+          "text": "do.",
+          "start": 89.52,
+          "end": 89.83
+        }
+      ],
+      "hide": 89.975
+    },
+    {
+      "text": "Log the change and check the aim,",
+      "show": 89.975,
+      "release": 91.86,
+      "words": [
+        {
+          "text": "Log",
+          "start": 90.09,
+          "end": 90.4
+        },
+        {
+          "text": "the",
+          "start": 90.4,
+          "end": 90.56
+        },
+        {
+          "text": "change",
+          "start": 90.56,
+          "end": 90.93
+        },
+        {
+          "text": "and",
+          "start": 90.93,
+          "end": 91.12
+        },
+        {
+          "text": "check",
+          "start": 91.12,
+          "end": 91.4
+        },
+        {
+          "text": "the",
+          "start": 91.4,
+          "end": 91.54
+        },
+        {
+          "text": "aim,",
+          "start": 91.54,
+          "end": 91.86
+        }
+      ],
+      "hide": 91.86
+    },
+    {
+      "text": "Don't let improvement change the game.",
+      "show": 91.86,
+      "release": 93.99,
+      "words": [
+        {
+          "text": "Don't",
+          "start": 91.96,
+          "end": 92.16
+        },
+        {
+          "text": "let",
+          "start": 92.16,
+          "end": 92.39
+        },
+        {
+          "text": "improvement",
+          "start": 92.39,
+          "end": 93.12
+        },
+        {
+          "text": "change",
+          "start": 93.12,
+          "end": 93.45
+        },
+        {
+          "text": "the",
+          "start": 93.45,
+          "end": 93.6
+        },
+        {
+          "text": "game.",
+          "start": 93.6,
+          "end": 93.99
+        }
+      ],
+      "hide": 93.99
+    },
+    {
+      "text": "Before a change can go to live,",
+      "show": 93.99,
+      "release": 95.96,
+      "words": [
+        {
+          "text": "Before",
+          "start": 94.1,
+          "end": 94.44
+        },
+        {
+          "text": "a",
+          "start": 94.44,
+          "end": 94.6
+        },
+        {
+          "text": "change",
+          "start": 94.6,
+          "end": 94.97
+        },
+        {
+          "text": "can",
+          "start": 94.97,
+          "end": 95.2
+        },
+        {
+          "text": "go",
+          "start": 95.2,
+          "end": 95.48
+        },
+        {
+          "text": "to",
+          "start": 95.48,
+          "end": 95.65
+        },
+        {
+          "text": "live,",
+          "start": 95.65,
+          "end": 95.96
+        }
+      ],
+      "hide": 95.96
+    },
+    {
+      "text": "Test what the change will take and give.",
+      "show": 95.96,
+      "release": 98.76,
+      "words": [
+        {
+          "text": "Test",
+          "start": 96.02,
+          "end": 96.34
+        },
+        {
+          "text": "what",
+          "start": 96.34,
+          "end": 96.54
+        },
+        {
+          "text": "the",
+          "start": 96.54,
+          "end": 96.73
+        },
+        {
+          "text": "change",
+          "start": 96.73,
+          "end": 97.04
+        },
+        {
+          "text": "will",
+          "start": 97.04,
+          "end": 97.29
+        },
+        {
+          "text": "take",
+          "start": 97.29,
+          "end": 97.83
+        },
+        {
+          "text": "and",
+          "start": 97.83,
+          "end": 98.29
+        },
+        {
+          "text": "give.",
+          "start": 98.29,
+          "end": 98.76
+        }
+      ],
+      "hide": 98.76
+    },
+    {
+      "text": "GoalChainer, MetaMo,",
+      "show": 98.76,
+      "release": 100.41,
+      "words": [
+        {
+          "text": "GoalChainer,",
+          "start": 98.8,
+          "end": 99.83
+        },
+        {
+          "text": "MetaMo,",
+          "start": 99.83,
+          "end": 100.41
+        }
+      ],
+      "hide": 100.41
+    },
+    {
+      "text": "Where shall the next intention go?",
+      "show": 100.41,
+      "release": 102.68,
+      "words": [
+        {
+          "text": "Where",
+          "start": 100.46,
+          "end": 100.7
+        },
+        {
+          "text": "shall",
+          "start": 100.7,
+          "end": 101.04
+        },
+        {
+          "text": "the",
+          "start": 101.04,
+          "end": 101.19
+        },
+        {
+          "text": "next",
+          "start": 101.19,
+          "end": 101.71
+        },
+        {
+          "text": "intention",
+          "start": 101.71,
+          "end": 102.37
+        },
+        {
+          "text": "go?",
+          "start": 102.37,
+          "end": 102.68
+        }
+      ],
+      "hide": 102.775
+    },
+    {
+      "text": "Medium-term memory,",
+      "show": 102.775,
+      "release": 104.55,
+      "words": [
+        {
+          "text": "Medium-term",
+          "start": 102.89,
+          "end": 103.89
+        },
+        {
+          "text": "memory,",
+          "start": 103.89,
+          "end": 104.55
+        }
+      ],
+      "hide": 104.55
+    },
+    {
+      "text": "In the Atomspace, a history.",
+      "show": 104.55,
+      "release": 106.55,
+      "words": [
+        {
+          "text": "In",
+          "start": 104.62,
+          "end": 104.82
+        },
+        {
+          "text": "the",
+          "start": 104.82,
+          "end": 105.01
+        },
+        {
+          "text": "Atomspace,",
+          "start": 105.01,
+          "end": 105.64
+        },
+        {
+          "text": "a",
+          "start": 105.64,
+          "end": 105.82
+        },
+        {
+          "text": "history.",
+          "start": 105.82,
+          "end": 106.55
+        }
+      ],
+      "hide": 106.83
+    },
+    {
+      "text": "Put control where goals reside,",
+      "show": 106.905,
+      "release": 108.89,
+      "words": [
+        {
+          "text": "Put",
+          "start": 107.02,
+          "end": 107.4
+        },
+        {
+          "text": "control",
+          "start": 107.4,
+          "end": 107.77
+        },
+        {
+          "text": "where",
+          "start": 107.77,
+          "end": 107.99
+        },
+        {
+          "text": "goals",
+          "start": 107.99,
+          "end": 108.33
+        },
+        {
+          "text": "reside,",
+          "start": 108.33,
+          "end": 108.89
+        }
+      ],
+      "hide": 108.89
+    },
+    {
+      "text": "Let the language model advise.",
+      "show": 108.89,
+      "release": 110.87,
+      "words": [
+        {
+          "text": "Let",
+          "start": 108.96,
+          "end": 109.2
+        },
+        {
+          "text": "the",
+          "start": 109.2,
+          "end": 109.33
+        },
+        {
+          "text": "language",
+          "start": 109.33,
+          "end": 109.82
+        },
+        {
+          "text": "model",
+          "start": 109.82,
+          "end": 110.26
+        },
+        {
+          "text": "advise.",
+          "start": 110.26,
+          "end": 110.87
+        }
+      ],
+      "hide": 110.87
+    },
+    {
+      "text": "A valued tool, not on the throne,",
+      "show": 110.87,
+      "release": 112.82,
+      "words": [
+        {
+          "text": "A",
+          "start": 110.94,
+          "end": 111.08
+        },
+        {
+          "text": "valued",
+          "start": 111.08,
+          "end": 111.58
+        },
+        {
+          "text": "tool,",
+          "start": 111.58,
+          "end": 111.92
+        },
+        {
+          "text": "not",
+          "start": 111.92,
+          "end": 112.16
+        },
+        {
+          "text": "on",
+          "start": 112.16,
+          "end": 112.32
+        },
+        {
+          "text": "the",
+          "start": 112.32,
+          "end": 112.46
+        },
+        {
+          "text": "throne,",
+          "start": 112.46,
+          "end": 112.82
+        }
+      ],
+      "hide": 112.82
+    },
+    {
+      "text": "The words it writes don't rule alone.",
+      "show": 112.82,
+      "release": 115.19,
+      "words": [
+        {
+          "text": "The",
+          "start": 112.86,
+          "end": 113.02
+        },
+        {
+          "text": "words",
+          "start": 113.02,
+          "end": 113.41
+        },
+        {
+          "text": "it",
+          "start": 113.41,
+          "end": 113.61
+        },
+        {
+          "text": "writes",
+          "start": 113.61,
+          "end": 113.96
+        },
+        {
+          "text": "don't",
+          "start": 113.96,
+          "end": 114.17
+        },
+        {
+          "text": "rule",
+          "start": 114.17,
+          "end": 114.46
+        },
+        {
+          "text": "alone.",
+          "start": 114.46,
+          "end": 115.19
+        }
+      ],
+      "hide": 115.19
+    },
+    {
+      "text": "On the road to Christmas,",
+      "show": 115.19,
+      "release": 116.91,
+      "words": [
+        {
+          "text": "On",
+          "start": 115.24,
+          "end": 115.44
+        },
+        {
+          "text": "the",
+          "start": 115.44,
+          "end": 115.57
+        },
+        {
+          "text": "road",
+          "start": 115.57,
+          "end": 115.84
+        },
+        {
+          "text": "to",
+          "start": 115.84,
+          "end": 116.06
+        },
+        {
+          "text": "Christmas,",
+          "start": 116.06,
+          "end": 116.91
+        }
+      ],
+      "hide": 117.085
+    },
+    {
+      "text": "Count the steps with me",
+      "show": 117.085,
+      "release": 118.49,
+      "words": [
+        {
+          "text": "Count",
+          "start": 117.2,
+          "end": 117.47
+        },
+        {
+          "text": "the",
+          "start": 117.47,
+          "end": 117.6
+        },
+        {
+          "text": "steps",
+          "start": 117.6,
+          "end": 117.94
+        },
+        {
+          "text": "with",
+          "start": 117.94,
+          "end": 118.14
+        },
+        {
+          "text": "me",
+          "start": 118.14,
+          "end": 118.49
+        }
+      ],
+      "hide": 118.715
+    },
+    {
+      "text": "Five golden rings!",
+      "show": 118.715,
+      "release": 120.04,
+      "words": [
+        {
+          "text": "Five",
+          "start": 118.83,
+          "end": 119.27
+        },
+        {
+          "text": "golden",
+          "start": 119.27,
+          "end": 119.65
+        },
+        {
+          "text": "rings!",
+          "start": 119.65,
+          "end": 120.04
+        }
+      ],
+      "hide": 120.125
+    },
+    {
+      "text": "Five steps, not five guarantees.",
+      "show": 120.125,
+      "release": 122.74,
+      "words": [
+        {
+          "text": "Five",
+          "start": 120.24,
+          "end": 120.59
+        },
+        {
+          "text": "steps,",
+          "start": 120.59,
+          "end": 121.12
+        },
+        {
+          "text": "not",
+          "start": 121.12,
+          "end": 121.42
+        },
+        {
+          "text": "five",
+          "start": 121.42,
+          "end": 121.84
+        },
+        {
+          "text": "guarantees.",
+          "start": 121.84,
+          "end": 122.74
+        }
+      ],
+      "hide": 122.765
+    },
+    {
+      "text": "Four \u2014 goals and memory.",
+      "show": 122.765,
+      "release": 124.65,
+      "words": [
+        {
+          "text": "Four",
+          "start": 122.88,
+          "end": 123.34
+        },
+        {
+          "text": "goals",
+          "start": 123.34,
+          "end": 123.68
+        },
+        {
+          "text": "and",
+          "start": 123.68,
+          "end": 123.83
+        },
+        {
+          "text": "memory.",
+          "start": 123.83,
+          "end": 124.65
+        }
+      ],
+      "separator": "\u2014",
+      "hide": 124.795
+    },
+    {
+      "text": "Three \u2014 test before release.",
+      "show": 124.795,
+      "release": 126.73,
+      "words": [
+        {
+          "text": "Three",
+          "start": 124.91,
+          "end": 125.36
+        },
+        {
+          "text": "test",
+          "start": 125.36,
+          "end": 125.75
+        },
+        {
+          "text": "before",
+          "start": 125.75,
+          "end": 126.1
+        },
+        {
+          "text": "release.",
+          "start": 126.1,
+          "end": 126.73
+        }
+      ],
+      "separator": "\u2014",
+      "hide": 126.865
+    },
+    {
+      "text": "Two \u2014 Iter can revise.",
+      "show": 126.865,
+      "release": 129.06,
+      "words": [
+        {
+          "text": "Two",
+          "start": 126.98,
+          "end": 127.48
+        },
+        {
+          "text": "Iter",
+          "start": 127.48,
+          "end": 127.89
+        },
+        {
+          "text": "can",
+          "start": 127.89,
+          "end": 128.2
+        },
+        {
+          "text": "revise.",
+          "start": 128.2,
+          "end": 129.06
+        }
+      ],
+      "separator": "\u2014",
+      "hide": 129.06
+    },
+    {
+      "text": "And Omega in a hive.",
+      "show": 129.06,
+      "release": 133.2,
+      "words": [
+        {
+          "text": "And",
+          "start": 129.1,
+          "end": 129.27
+        },
+        {
+          "text": "Omega",
+          "start": 129.27,
+          "end": 131.05
+        },
+        {
+          "text": "in",
+          "start": 131.05,
+          "end": 131.22
+        },
+        {
+          "text": "a",
+          "start": 131.22,
+          "end": 131.48
+        },
+        {
+          "text": "hive.",
+          "start": 131.48,
+          "end": 133.2
+        }
+      ],
+      "hide": 133.48
+    },
+    {
+      "text": "Let the topmost layers learn",
+      "show": 139.375,
+      "release": 141.13,
+      "words": [
+        {
+          "text": "Let",
+          "start": 139.49,
+          "end": 139.7
+        },
+        {
+          "text": "the",
+          "start": 139.7,
+          "end": 139.8
+        },
+        {
+          "text": "topmost",
+          "start": 139.8,
+          "end": 140.33
+        },
+        {
+          "text": "layers",
+          "start": 140.33,
+          "end": 140.71
+        },
+        {
+          "text": "learn",
+          "start": 140.71,
+          "end": 141.13
+        }
+      ],
+      "hide": 141.345
+    },
+    {
+      "text": "As the stored relations turn.",
+      "show": 141.345,
+      "release": 143.18,
+      "words": [
+        {
+          "text": "As",
+          "start": 141.46,
+          "end": 141.65
+        },
+        {
+          "text": "the",
+          "start": 141.65,
+          "end": 141.78
+        },
+        {
+          "text": "stored",
+          "start": 141.78,
+          "end": 142.09
+        },
+        {
+          "text": "relations",
+          "start": 142.09,
+          "end": 142.74
+        },
+        {
+          "text": "turn.",
+          "start": 142.74,
+          "end": 143.18
+        }
+      ],
+      "hide": 143.46
+    },
+    {
+      "text": "From the Atomspace to weights,",
+      "show": 143.465,
+      "release": 145.16,
+      "words": [
+        {
+          "text": "From",
+          "start": 143.58,
+          "end": 143.78
+        },
+        {
+          "text": "the",
+          "start": 143.78,
+          "end": 143.98
+        },
+        {
+          "text": "Atomspace",
+          "start": 143.98,
+          "end": 144.59
+        },
+        {
+          "text": "to",
+          "start": 144.59,
+          "end": 144.76
+        },
+        {
+          "text": "weights,",
+          "start": 144.76,
+          "end": 145.16
+        }
+      ],
+      "hide": 145.195
+    },
+    {
+      "text": "Continual tuning, update by update.",
+      "show": 145.195,
+      "release": 147.53,
+      "words": [
+        {
+          "text": "Continual",
+          "start": 145.31,
+          "end": 145.91
+        },
+        {
+          "text": "tuning,",
+          "start": 145.91,
+          "end": 146.31
+        },
+        {
+          "text": "update",
+          "start": 146.31,
+          "end": 146.75
+        },
+        {
+          "text": "by",
+          "start": 146.75,
+          "end": 147.03
+        },
+        {
+          "text": "update.",
+          "start": 147.03,
+          "end": 147.53
+        }
+      ],
+      "hide": 147.53
+    },
+    {
+      "text": "At GPT-3 scale, it works okay,",
+      "show": 147.53,
+      "release": 149.83,
+      "words": [
+        {
+          "text": "At",
+          "start": 147.64,
+          "end": 147.83
+        },
+        {
+          "text": "GPT-3",
+          "start": 147.83,
+          "end": 148.72,
+          "parts": [
+            147.83,
+            148.09,
+            148.34,
+            148.57
+          ]
+        },
+        {
+          "text": "scale,",
+          "start": 148.72,
+          "end": 149.1
+        },
+        {
+          "text": "it",
+          "start": 149.1,
+          "end": 149.23
+        },
+        {
+          "text": "works",
+          "start": 149.23,
+          "end": 149.46
+        },
+        {
+          "text": "okay,",
+          "start": 149.46,
+          "end": 149.83
+        }
+      ],
+      "hide": 149.83
+    },
+    {
+      "text": "At frontier scale, not yet today.",
+      "show": 149.83,
+      "release": 151.87,
+      "words": [
+        {
+          "text": "At",
+          "start": 149.85,
+          "end": 149.96
+        },
+        {
+          "text": "frontier",
+          "start": 149.96,
+          "end": 150.35
+        },
+        {
+          "text": "scale,",
+          "start": 150.35,
+          "end": 150.81
+        },
+        {
+          "text": "not",
+          "start": 150.81,
+          "end": 151.05
+        },
+        {
+          "text": "yet",
+          "start": 151.05,
+          "end": 151.36
+        },
+        {
+          "text": "today.",
+          "start": 151.36,
+          "end": 151.87
+        }
+      ],
+      "hide": 151.885
+    },
+    {
+      "text": "More compute to test the climb,",
+      "show": 151.885,
+      "release": 153.99,
+      "words": [
+        {
+          "text": "More",
+          "start": 152.0,
+          "end": 152.37
+        },
+        {
+          "text": "compute",
+          "start": 152.37,
+          "end": 152.89
+        },
+        {
+          "text": "to",
+          "start": 152.89,
+          "end": 153.06
+        },
+        {
+          "text": "test",
+          "start": 153.06,
+          "end": 153.39
+        },
+        {
+          "text": "the",
+          "start": 153.39,
+          "end": 153.51
+        },
+        {
+          "text": "climb,",
+          "start": 153.51,
+          "end": 153.99
+        }
+      ],
+      "hide": 153.99
+    },
+    {
+      "text": "Three through five take research time.",
+      "show": 153.99,
+      "release": 158.18,
+      "words": [
+        {
+          "text": "Three",
+          "start": 154.09,
+          "end": 154.33
+        },
+        {
+          "text": "through",
+          "start": 154.33,
+          "end": 154.56
+        },
+        {
+          "text": "five",
+          "start": 154.56,
+          "end": 154.91
+        },
+        {
+          "text": "take",
+          "start": 154.91,
+          "end": 155.13
+        },
+        {
+          "text": "research",
+          "start": 155.13,
+          "end": 155.65
+        },
+        {
+          "text": "time.",
+          "start": 155.65,
+          "end": 158.18
+        }
+      ],
+      "hide": 158.46
+    },
+    {
+      "text": "On the road to Christmas,",
+      "show": 174.505,
+      "release": 176.3,
+      "words": [
+        {
+          "text": "On",
+          "start": 174.62,
+          "end": 174.83
+        },
+        {
+          "text": "the",
+          "start": 174.83,
+          "end": 174.97
+        },
+        {
+          "text": "road",
+          "start": 174.97,
+          "end": 175.25
+        },
+        {
+          "text": "to",
+          "start": 175.25,
+          "end": 175.48
+        },
+        {
+          "text": "Christmas,",
+          "start": 175.48,
+          "end": 176.3
+        }
+      ],
+      "hide": 176.505
+    },
+    {
+      "text": "Count the steps with me",
+      "show": 176.505,
+      "release": 177.9,
+      "words": [
+        {
+          "text": "Count",
+          "start": 176.62,
+          "end": 176.9
+        },
+        {
+          "text": "the",
+          "start": 176.9,
+          "end": 177.02
+        },
+        {
+          "text": "steps",
+          "start": 177.02,
+          "end": 177.34
+        },
+        {
+          "text": "with",
+          "start": 177.34,
+          "end": 177.57
+        },
+        {
+          "text": "me",
+          "start": 177.57,
+          "end": 177.9
+        }
+      ],
+      "hide": 178.115
+    },
+    {
+      "text": "Five golden rings!",
+      "show": 178.115,
+      "release": 179.45,
+      "words": [
+        {
+          "text": "Five",
+          "start": 178.23,
+          "end": 178.65
+        },
+        {
+          "text": "golden",
+          "start": 178.65,
+          "end": 179.04
+        },
+        {
+          "text": "rings!",
+          "start": 179.04,
+          "end": 179.45
+        }
+      ],
+      "hide": 179.595
+    },
+    {
+      "text": "Five \u2014 top layers learning.",
+      "show": 179.595,
+      "release": 182.13,
+      "words": [
+        {
+          "text": "Five",
+          "start": 179.71,
+          "end": 180.26
+        },
+        {
+          "text": "top",
+          "start": 180.26,
+          "end": 180.66
+        },
+        {
+          "text": "layers",
+          "start": 180.66,
+          "end": 181.22
+        },
+        {
+          "text": "learning.",
+          "start": 181.22,
+          "end": 182.13
+        }
+      ],
+      "separator": "\u2014",
+      "hide": 182.145
+    },
+    {
+      "text": "Four \u2014 goals and memory.",
+      "show": 182.145,
+      "release": 184.01,
+      "words": [
+        {
+          "text": "Four",
+          "start": 182.26,
+          "end": 182.72
+        },
+        {
+          "text": "goals",
+          "start": 182.72,
+          "end": 183.06
+        },
+        {
+          "text": "and",
+          "start": 183.06,
+          "end": 183.23
+        },
+        {
+          "text": "memory.",
+          "start": 183.23,
+          "end": 184.01
+        }
+      ],
+      "separator": "\u2014",
+      "hide": 184.205
+    },
+    {
+      "text": "Three \u2014 test before release.",
+      "show": 184.205,
+      "release": 186.12,
+      "words": [
+        {
+          "text": "Three",
+          "start": 184.32,
+          "end": 184.78
+        },
+        {
+          "text": "test",
+          "start": 184.78,
+          "end": 185.19
+        },
+        {
+          "text": "before",
+          "start": 185.19,
+          "end": 185.49
+        },
+        {
+          "text": "release.",
+          "start": 185.49,
+          "end": 186.12
+        }
+      ],
+      "separator": "\u2014",
+      "hide": 186.225
+    },
+    {
+      "text": "Two \u2014 Iter can revise.",
+      "show": 186.225,
+      "release": 188.41,
+      "words": [
+        {
+          "text": "Two",
+          "start": 186.34,
+          "end": 186.86
+        },
+        {
+          "text": "Iter",
+          "start": 186.86,
+          "end": 187.27
+        },
+        {
+          "text": "can",
+          "start": 187.27,
+          "end": 187.56
+        },
+        {
+          "text": "revise.",
+          "start": 187.56,
+          "end": 188.41
+        }
+      ],
+      "separator": "\u2014",
+      "hide": 188.41
+    },
+    {
+      "text": "And Omega in a hive!",
+      "show": 188.41,
+      "release": 191.92,
+      "words": [
+        {
+          "text": "And",
+          "start": 188.47,
+          "end": 188.66
+        },
+        {
+          "text": "Omega",
+          "start": 188.66,
+          "end": 190.44
+        },
+        {
+          "text": "in",
+          "start": 190.44,
+          "end": 190.62
+        },
+        {
+          "text": "a",
+          "start": 190.62,
+          "end": 190.84
+        },
+        {
+          "text": "hive!",
+          "start": 190.84,
+          "end": 191.92
+        }
+      ],
+      "hide": 192.2
+    },
+    {
+      "text": "Teach one cell, then teach another,",
+      "show": 194.365,
+      "release": 196.48,
+      "words": [
+        {
+          "text": "Teach",
+          "start": 194.48,
+          "end": 194.73
+        },
+        {
+          "text": "one",
+          "start": 194.73,
+          "end": 194.99
+        },
+        {
+          "text": "cell,",
+          "start": 194.99,
+          "end": 195.38
+        },
+        {
+          "text": "then",
+          "start": 195.38,
+          "end": 195.63
+        },
+        {
+          "text": "teach",
+          "start": 195.63,
+          "end": 195.96
+        },
+        {
+          "text": "another,",
+          "start": 195.96,
+          "end": 196.48
+        }
+      ],
+      "hide": 196.48
+    },
+    {
+      "text": "Why one thrives more than the other",
+      "show": 196.48,
+      "release": 198.56,
+      "words": [
+        {
+          "text": "Why",
+          "start": 196.51,
+          "end": 196.75
+        },
+        {
+          "text": "one",
+          "start": 196.75,
+          "end": 197.0
+        },
+        {
+          "text": "thrives",
+          "start": 197.0,
+          "end": 197.45
+        },
+        {
+          "text": "more",
+          "start": 197.45,
+          "end": 197.71
+        },
+        {
+          "text": "than",
+          "start": 197.71,
+          "end": 197.94
+        },
+        {
+          "text": "the",
+          "start": 197.94,
+          "end": 198.07
+        },
+        {
+          "text": "other",
+          "start": 198.07,
+          "end": 198.56
+        }
+      ],
+      "hide": 198.665
+    },
+    {
+      "text": "Is a question, not a claim.",
+      "show": 198.665,
+      "release": 200.55,
+      "words": [
+        {
+          "text": "Is",
+          "start": 198.78,
+          "end": 198.96
+        },
+        {
+          "text": "a",
+          "start": 198.96,
+          "end": 199.08
+        },
+        {
+          "text": "question,",
+          "start": 199.08,
+          "end": 199.69
+        },
+        {
+          "text": "not",
+          "start": 199.69,
+          "end": 199.89
+        },
+        {
+          "text": "a",
+          "start": 199.89,
+          "end": 200.07
+        },
+        {
+          "text": "claim.",
+          "start": 200.07,
+          "end": 200.55
+        }
+      ],
+      "hide": 200.575
+    },
+    {
+      "text": "No two hives need grow the same.",
+      "show": 200.575,
+      "release": 202.53,
+      "words": [
+        {
+          "text": "No",
+          "start": 200.69,
+          "end": 200.86
+        },
+        {
+          "text": "two",
+          "start": 200.86,
+          "end": 201.09
+        },
+        {
+          "text": "hives",
+          "start": 201.09,
+          "end": 201.48
+        },
+        {
+          "text": "need",
+          "start": 201.48,
+          "end": 201.72
+        },
+        {
+          "text": "grow",
+          "start": 201.72,
+          "end": 202.0
+        },
+        {
+          "text": "the",
+          "start": 202.0,
+          "end": 202.1
+        },
+        {
+          "text": "same.",
+          "start": 202.1,
+          "end": 202.53
+        }
+      ],
+      "hide": 202.625
+    },
+    {
+      "text": "From the agents, hives may rise,",
+      "show": 202.625,
+      "release": 204.7,
+      "words": [
+        {
+          "text": "From",
+          "start": 202.74,
+          "end": 203.01
+        },
+        {
+          "text": "the",
+          "start": 203.01,
+          "end": 203.22
+        },
+        {
+          "text": "agents,",
+          "start": 203.22,
+          "end": 203.72
+        },
+        {
+          "text": "hives",
+          "start": 203.72,
+          "end": 204.08
+        },
+        {
+          "text": "may",
+          "start": 204.08,
+          "end": 204.28
+        },
+        {
+          "text": "rise,",
+          "start": 204.28,
+          "end": 204.7
+        }
+      ],
+      "hide": 204.7
+    },
+    {
+      "text": "Supercolonies, a new surprise.",
+      "show": 204.7,
+      "release": 206.63,
+      "words": [
+        {
+          "text": "Supercolonies,",
+          "start": 204.73,
+          "end": 205.63
+        },
+        {
+          "text": "a",
+          "start": 205.63,
+          "end": 205.72
+        },
+        {
+          "text": "new",
+          "start": 205.72,
+          "end": 205.95
+        },
+        {
+          "text": "surprise.",
+          "start": 205.95,
+          "end": 206.63
+        }
+      ],
+      "hide": 206.665
+    },
+    {
+      "text": "Ring the bells, let the work go on,",
+      "show": 206.665,
+      "release": 209.31,
+      "words": [
+        {
+          "text": "Ring",
+          "start": 206.78,
+          "end": 207.06
+        },
+        {
+          "text": "the",
+          "start": 207.06,
+          "end": 207.22
+        },
+        {
+          "text": "bells,",
+          "start": 207.22,
+          "end": 207.65
+        },
+        {
+          "text": "let",
+          "start": 207.65,
+          "end": 207.98
+        },
+        {
+          "text": "the",
+          "start": 207.98,
+          "end": 208.23
+        },
+        {
+          "text": "work",
+          "start": 208.23,
+          "end": 208.51
+        },
+        {
+          "text": "go",
+          "start": 208.51,
+          "end": 208.8
+        },
+        {
+          "text": "on,",
+          "start": 208.8,
+          "end": 209.31
+        }
+      ],
+      "hide": 209.31
+    },
+    {
+      "text": "What we build is not yet done.",
+      "show": 209.31,
+      "release": 212.51,
+      "words": [
+        {
+          "text": "What",
+          "start": 209.41,
+          "end": 209.64
+        },
+        {
+          "text": "we",
+          "start": 209.64,
+          "end": 209.9
+        },
+        {
+          "text": "build",
+          "start": 209.9,
+          "end": 210.19
+        },
+        {
+          "text": "is",
+          "start": 210.19,
+          "end": 210.41
+        },
+        {
+          "text": "not",
+          "start": 210.41,
+          "end": 210.91
+        },
+        {
+          "text": "yet",
+          "start": 210.91,
+          "end": 211.4
+        },
+        {
+          "text": "done.",
+          "start": 211.4,
+          "end": 212.51
+        }
+      ],
+      "hide": 212.79
+    },
+    {
+      "text": "Merry Christmas, everyone.",
+      "show": 215.915,
+      "release": 217.86,
+      "words": [
+        {
+          "text": "Merry",
+          "start": 216.03,
+          "end": 216.44
+        },
+        {
+          "text": "Christmas,",
+          "start": 216.44,
+          "end": 217.07
+        },
+        {
+          "text": "everyone.",
+          "start": 217.07,
+          "end": 217.86
+        }
+      ],
+      "hide": 218.16
+    }
+  ]
+}

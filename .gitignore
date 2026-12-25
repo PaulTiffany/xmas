@@ -1,0 +1,10 @@
+*.mp3
+*.zip
+*.mp4
+*.wav
+*.m4a
+__pycache__/
+media/
+scratch/
+*.npz
+*.log

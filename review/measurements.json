@@ -1,0 +1,194 @@
+{
+  "Omega-Christmas-1080p.mp4": {
+    "bytes": 86332252,
+    "sha256": "a3161526096d5c0de95834dc87def602d37067969693f550ae80014993571e5c",
+    "faststart": true,
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "224.000000",
+      "start_time": "0.000000"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "channels": 2,
+      "sample_rate": "48000",
+      "duration": "224.000000",
+      "start_time": "0.000000",
+      "decoded_samples_per_channel": 10752000,
+      "peak_dbfs": -3.174,
+      "clipped_samples": 0,
+      "sync_seconds_lag_samples_correlation": [
+        [
+          1,
+          0,
+          0.99997
+        ],
+        [
+          9.2,
+          0,
+          0.999361
+        ],
+        [
+          25.26,
+          0,
+          0.99997
+        ],
+        [
+          53.33,
+          0,
+          0.999435
+        ],
+        [
+          81.55,
+          0,
+          0.999263
+        ],
+        [
+          98.8,
+          0,
+          0.999172
+        ],
+        [
+          116,
+          0,
+          0.999046
+        ],
+        [
+          147.64,
+          0,
+          0.999353
+        ],
+        [
+          174.62,
+          0,
+          0.998955
+        ],
+        [
+          209.41,
+          0,
+          0.999578
+        ],
+        [
+          216.03,
+          0,
+          0.999515
+        ],
+        [
+          221.65,
+          0,
+          0.99972
+        ]
+      ],
+      "aac_sha256": "cb33d4280c2ad30f4de372f7f50e4098664d861fdea111ce61ba9647aa3b745e"
+    },
+    "frames": 6720,
+    "minimum_luma_sd": 46.81,
+    "luma_mean_range": [
+      90.29,
+      191.77
+    ],
+    "highlight_checks": 366,
+    "minimum_red_fraction": 0.633,
+    "weak_highlights": []
+  },
+  "Omega-Christmas-720p.mp4": {
+    "bytes": 42381931,
+    "sha256": "8d2ced002319a5c66dd31f2c6ae497640ab9c6027b620eb1a9186b1cbfe05c93",
+    "faststart": true,
+    "video": {
+      "width": 1280,
+      "height": 720,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "224.000000",
+      "start_time": "0.000000"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "channels": 2,
+      "sample_rate": "48000",
+      "duration": "224.000000",
+      "start_time": "0.000000",
+      "decoded_samples_per_channel": 10752000,
+      "peak_dbfs": -3.174,
+      "clipped_samples": 0,
+      "sync_seconds_lag_samples_correlation": [
+        [
+          1,
+          0,
+          0.99997
+        ],
+        [
+          9.2,
+          0,
+          0.999361
+        ],
+        [
+          25.26,
+          0,
+          0.99997
+        ],
+        [
+          53.33,
+          0,
+          0.999435
+        ],
+        [
+          81.55,
+          0,
+          0.999263
+        ],
+        [
+          98.8,
+          0,
+          0.999172
+        ],
+        [
+          116,
+          0,
+          0.999046
+        ],
+        [
+          147.64,
+          0,
+          0.999353
+        ],
+        [
+          174.62,
+          0,
+          0.998955
+        ],
+        [
+          209.41,
+          0,
+          0.999578
+        ],
+        [
+          216.03,
+          0,
+          0.999515
+        ],
+        [
+          221.65,
+          0,
+          0.99972
+        ]
+      ],
+      "aac_sha256": "cb33d4280c2ad30f4de372f7f50e4098664d861fdea111ce61ba9647aa3b745e"
+    },
+    "frames": 6720,
+    "minimum_luma_sd": 45.98,
+    "luma_mean_range": [
+      88.99,
+      191.17
+    ],
+    "highlight_checks": 366,
+    "minimum_red_fraction": 0.626,
+    "weak_highlights": []
+  }
+}

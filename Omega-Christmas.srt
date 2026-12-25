@@ -1,0 +1,311 @@
+1
+00:00:00,100 --> 00:00:08,810
+[Bells and a plucked synth trade phrases]
+
+2
+00:00:09,085 --> 00:00:12,030
+On the first day of Christmas
+
+3
+00:00:12,030 --> 00:00:14,300
+My true love sent to me
+
+4
+00:00:15,375 --> 00:00:18,560
+An Omega in a hive.
+
+5
+00:00:18,660 --> 00:00:24,900
+[The rhythm builds]
+
+6
+00:00:25,145 --> 00:00:28,000
+Wrap the Omega core in hives,
+
+7
+00:00:29,205 --> 00:00:32,120
+Let many agents share their lives.
+
+8
+00:00:33,125 --> 00:00:35,900
+One little cell can learn a part,
+
+9
+00:00:36,935 --> 00:00:40,070
+A colony may find its art.
+
+10
+00:00:41,035 --> 00:00:43,180
+Then Iter turns the wrench within,
+
+11
+00:00:43,180 --> 00:00:45,280
+Rewrites the way its work begins.
+
+12
+00:00:45,280 --> 00:00:47,250
+Ben puts it to work today
+
+13
+00:00:47,250 --> 00:00:49,600
+Researching how to find a way.
+
+14
+00:00:49,600 --> 00:00:51,565
+On the road to Christmas,
+
+15
+00:00:51,565 --> 00:00:53,200
+Count the steps with me
+
+16
+00:00:53,215 --> 00:00:54,605
+Five golden rings!
+
+17
+00:00:54,605 --> 00:00:57,540
+Five steps, not five guarantees.
+
+18
+00:00:57,715 --> 00:00:59,210
+Iter can revise.
+
+19
+00:00:59,210 --> 00:01:01,280
+One — Omega in a hive.
+
+20
+00:01:01,280 --> 00:01:03,890
+Ring the bells, let the work go on,
+
+21
+00:01:03,890 --> 00:01:06,640
+What we build is not yet done.
+
+22
+00:01:06,830 --> 00:01:13,820
+[Syncopated bass riff]
+
+23
+00:01:14,200 --> 00:01:21,100
+[A high string melody takes over]
+
+24
+00:01:21,435 --> 00:01:23,610
+Now give that freedom rules to meet,
+
+25
+00:01:23,610 --> 00:01:25,700
+A sandbox for each new repeat.
+
+26
+00:01:25,700 --> 00:01:27,880
+GOLEM puts the changes through
+
+27
+00:01:27,880 --> 00:01:29,975
+Tests of what they ought to do.
+
+28
+00:01:29,975 --> 00:01:31,860
+Log the change and check the aim,
+
+29
+00:01:31,860 --> 00:01:33,990
+Don't let improvement change the game.
+
+30
+00:01:33,990 --> 00:01:35,960
+Before a change can go to live,
+
+31
+00:01:35,960 --> 00:01:38,760
+Test what the change will take and give.
+
+32
+00:01:38,760 --> 00:01:40,410
+GoalChainer, MetaMo,
+
+33
+00:01:40,410 --> 00:01:42,775
+Where shall the next intention go?
+
+34
+00:01:42,775 --> 00:01:44,550
+Medium-term memory,
+
+35
+00:01:44,550 --> 00:01:46,830
+In the Atomspace, a history.
+
+36
+00:01:46,905 --> 00:01:48,890
+Put control where goals reside,
+
+37
+00:01:48,890 --> 00:01:50,870
+Let the language model advise.
+
+38
+00:01:50,870 --> 00:01:52,820
+A valued tool, not on the throne,
+
+39
+00:01:52,820 --> 00:01:55,190
+The words it writes don't rule alone.
+
+40
+00:01:55,190 --> 00:01:57,085
+On the road to Christmas,
+
+41
+00:01:57,085 --> 00:01:58,715
+Count the steps with me
+
+42
+00:01:58,715 --> 00:02:00,125
+Five golden rings!
+
+43
+00:02:00,125 --> 00:02:02,765
+Five steps, not five guarantees.
+
+44
+00:02:02,765 --> 00:02:04,795
+Four — goals and memory.
+
+45
+00:02:04,795 --> 00:02:06,865
+Three — test before release.
+
+46
+00:02:06,865 --> 00:02:09,060
+Two — Iter can revise.
+
+47
+00:02:09,060 --> 00:02:13,480
+And Omega in a hive.
+
+48
+00:02:13,730 --> 00:02:19,100
+[Bass and bells]
+
+49
+00:02:19,375 --> 00:02:21,345
+Let the topmost layers learn
+
+50
+00:02:21,345 --> 00:02:23,460
+As the stored relations turn.
+
+51
+00:02:23,465 --> 00:02:25,195
+From the Atomspace to weights,
+
+52
+00:02:25,195 --> 00:02:27,530
+Continual tuning, update by update.
+
+53
+00:02:27,530 --> 00:02:29,830
+At GPT-3 scale, it works okay,
+
+54
+00:02:29,830 --> 00:02:31,885
+At frontier scale, not yet today.
+
+55
+00:02:31,885 --> 00:02:33,990
+More compute to test the climb,
+
+56
+00:02:33,990 --> 00:02:38,460
+Three through five take research time.
+
+57
+00:02:38,630 --> 00:02:46,080
+[Plucked chords and handclaps]
+
+58
+00:02:46,450 --> 00:02:54,270
+[The beat builds, then drops out]
+
+59
+00:02:54,505 --> 00:02:56,505
+On the road to Christmas,
+
+60
+00:02:56,505 --> 00:02:58,115
+Count the steps with me
+
+61
+00:02:58,115 --> 00:02:59,595
+Five golden rings!
+
+62
+00:02:59,595 --> 00:03:02,145
+Five — top layers learning.
+
+63
+00:03:02,145 --> 00:03:04,205
+Four — goals and memory.
+
+64
+00:03:04,205 --> 00:03:06,225
+Three — test before release.
+
+65
+00:03:06,225 --> 00:03:08,410
+Two — Iter can revise.
+
+66
+00:03:08,410 --> 00:03:12,200
+And Omega in a hive!
+
+67
+00:03:12,230 --> 00:03:14,220
+[Instrumental fill]
+
+68
+00:03:14,365 --> 00:03:16,480
+Teach one cell, then teach another,
+
+69
+00:03:16,480 --> 00:03:18,665
+Why one thrives more than the other
+
+70
+00:03:18,665 --> 00:03:20,575
+Is a question, not a claim.
+
+71
+00:03:20,575 --> 00:03:22,625
+No two hives need grow the same.
+
+72
+00:03:22,625 --> 00:03:24,700
+From the agents, hives may rise,
+
+73
+00:03:24,700 --> 00:03:26,665
+Supercolonies, a new surprise.
+
+74
+00:03:26,665 --> 00:03:29,310
+Ring the bells, let the work go on,
+
+75
+00:03:29,310 --> 00:03:32,790
+What we build is not yet done.
+
+76
+00:03:32,980 --> 00:03:35,650
+[Soft keyboard chords]
+
+77
+00:03:35,915 --> 00:03:38,160
+Merry Christmas, everyone.
+
+78
+00:03:38,400 --> 00:03:43,800
+[The bass returns, then one final chord]
