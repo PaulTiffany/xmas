@@ -30,7 +30,7 @@ The supplied beat and word maps remain in [timing](timing). The original carol p
 
 ## License and attribution
 
-© 2026 Paul Carver Tiffany III. The original project materials, including the film, artwork, documentation and production source, are licensed under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent Paul Carver Tiffany III holds the rights to license them. See [LICENSE](LICENSE). Third-party materials, quoted source material, and any separately governed rights in the Suno audio are not relicensed by this notice.
+© 2026 Paul Carver Tiffany III. This project, including its music (the Suno-generated soundtrack), audiovisual production, original artwork, documentation and production source, is released under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), to the extent of the rights held by the licensor. See [LICENSE](LICENSE). Public-domain material remains in the public domain. Third-party materials and quoted source material are not relicensed by this notice.
 
 Suggested attribution: *Five Golden Rings (Omega Christmas)* — Paul Carver Tiffany III, [project repository](https://github.com/PaulTiffany/xmas), CC BY 4.0. Indicate any changes.
 
