@@ -29,3 +29,9 @@ Paul supplied the account of Ben Goertzel’s December 2026 BGI Commons Telegram
 The redbreast, flying bell, honeycomb, ornaments, winter valley and mechanical diagrams are original procedural artwork for this film. The print reference credited in the original [brief](ASTRA.md) is [@anabology’s halftone portrait overlay](https://claudevideo.org/videos/claude-pop-music-video-with-a-halftone-portrait-overlay). Only the described layering technique informed the design. No reference imagery, footage, music, stock library, generated imagery, remote models or paid services entered the build. The palette, cast, pacing, halftone screens and illustrated tests are creative decisions.
 
 Manim Community's Text objects supply cubic outlines for the sung words. A separate Cairo compositor moves and inks those outlines, including a gold progress mark under the current word. Windows fonts are used locally and are not distributed. [SHOTS.md](SHOTS.md) follows the action in source seconds. See [QA.md](QA.md) for delivery checks.
+
+## Original creative conversation
+
+The [shared ChatGPT conversation](https://chatgpt.com/share/6b2f0bb5-1cd4-83e9-a44f-99e464f964c1) documents Paul's original request, the musical adaptation and Suno generation, the take selection, the visual technique choice, and the Astra production handoff. Shared by Paul Carver Tiffany III as project provenance.
+
+See [README.md](README.md#license-and-attribution) for attribution and licensing scope and [LICENSE](LICENSE) for the CC BY 4.0 license text.
