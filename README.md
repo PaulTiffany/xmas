@@ -27,3 +27,11 @@ Run `python build.py all` with Paul's original take B MP3 in the project root an
 - [Original production brief](ASTRA.md) and [Paul’s forum draft](FORUM_POST.txt)
 
 The supplied beat and word maps remain in [timing](timing). The original carol prompt, roadmap source and forum draft are retained for context. This independent project uses no additional audio downloads, stems or new media services.
+
+## License and attribution
+
+© 2026 Paul Carver Tiffany III. The original project materials, including the film, artwork, documentation and production source, are licensed under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent Paul Carver Tiffany III holds the rights to license them. See [LICENSE](LICENSE). Third-party materials, quoted source material, and any separately governed rights in the Suno audio are not relicensed by this notice.
+
+Suggested attribution: *Five Golden Rings (Omega Christmas)* — Paul Carver Tiffany III, [project repository](https://github.com/PaulTiffany/xmas), CC BY 4.0. Indicate any changes.
+
+For the initial creative process, musical composition, Suno generation and Astra handoff, see the [original ChatGPT conversation](https://chatgpt.com/share/6b2f0bb5-1cd4-83e9-a44f-99e464f964c1). Additional production provenance is recorded in [PROVENANCE.md](PROVENANCE.md).
